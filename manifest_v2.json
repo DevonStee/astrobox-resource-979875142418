@@ -84,6 +84,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "BINARY",
+        "description": "BINARY — binary dot clock, orange and gray\nReads hours, minutes and seconds in binary. A concept face, mostly for fun; free to take.\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: made Smart Band 9 Pro / 10 Pro versions, and also added a REDMI Watch 6 version\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "BINARY",
+        "description": "BINARY — 2進数ドット時計、オレンジとグレー\n時・分・秒を2進数で読むコンセプト文字盤です。遊び心がメインなので、ご自由にどうぞ。\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：Smart Band 9 Pro / 10 Pro版を作り、REDMI Watch 6版も追加しました。\nAstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
